@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos  Store Abancay</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+   
+    <header class="header-productos">
+
+        <div class="menu container">
+
+            <a href="index.html" class="logo">
+                STORE ABANCAY
+            </a>
+
+            <nav class="navbar">
+
+                <ul class="nav-links">
+
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Productos</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Login</a></li>
+
+                </ul>
+
+            </nav>
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="images/car.svg" id="img-carrito" alt="carrito ">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-2">Vaciar Carrito</a>
+                        </div>
+                    </li>
+                </ul>
+                
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <section class="titulo-page">
+
+        <h2>Nuestros Productos</h2>
+
+        <p>
+            Descubre prendas modernas y urbanas para cualquier ocasión.
+        </p>
+
+    </section>
+
+
+    <section class="filtros container">
+
+        <a href="poleras.html">
+    <button>Poleras</button>
+        </a>
+        <a href="casacas.html">
+            <button>Casacas</button>
+        </a>
+        <a href="pantalones.html">
+            <button>Pantalones</button>
+        </a>
+    
+
+    </section>
+
+
+    <main class="products container" id="lista-1">
+
+        <div class="product-content">
+
+         
+            <div class="product">
+
+                <img src="images/p1.jpg" alt="Polera Oversize">
+
+                <div class="product-txt">
+
+                    <h3>Polera Oversize Negra</h3>
+
+                    <p>
+                        Diseño urbano moderno.
+                    </p>
+
+                    <p class="precio">
+                        S/ 120
+                    </p>
+
+                    <a href="#" class="agregar-carrito btn-2" data-id="1">
+                        Agregar al carrito
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="product">
+
+                <img src="image2.avif" alt="Casaca Urban">
+
+                <div class="product-txt">
+
+                    <h3>Casaca Urban Black</h3>
+
+                    <p>
+                        Estilo moderno y elegante.
+                    </p>
+
+                    <p class="precio">
+                        S/ 180
+                    </p>
+
+                    <a href="#" class="agregar-carrito btn-2" data-id="2">
+                        Agregar al carrito
+                    </a>
+
+                </div>
+
+            </div>
+
+       
+            <div class="product">
+
+                <img src="images/p2.jpg" alt="Jean Slim Fit">
+
+                <div class="product-txt">
+
+                    <h3>Jean Slim Fit</h3>
+
+                    <p>
+                        Ajuste cómodo y moderno.
+                    </p>
+
+                    <p class="precio">
+                        S/ 140
+                    </p>
+
+                    <a href="#" class="agregar-carrito btn-2" data-id="3">
+                        Agregar al carrito
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
